@@ -366,6 +366,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.mediatek
 
+# Disable deprecated configstore HAL (SIGSYS crash-loop on A17)
+PRODUCT_PACKAGES += \
+    disable_configstore
+
 # VNDK
 PRODUCT_PACKAGES += \
     libbase_shim
