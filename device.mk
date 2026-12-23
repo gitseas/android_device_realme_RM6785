@@ -59,6 +59,8 @@ PRODUCT_PACKAGES += \
 
 # Bypass Lock State for Kaeru
 $(call soong_config_set_bool,fastbootd,bypass_lock_state,true)
+PRODUCT_PACKAGES += \
+    fastbootd
 
 # Camera
 $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.RM6785)
