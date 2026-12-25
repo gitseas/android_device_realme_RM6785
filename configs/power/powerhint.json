@@ -135,11 +135,12 @@
       "Path": "/dev/cpuctl/foreground/cpu.uclamp.min",
       "Values": [
         "0",
+        "10",
         "15",
         "30",
         "100"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -147,6 +148,7 @@
       "Path": "/dev/cpuctl/top-app/cpu.uclamp.min",
       "Values": [
         "0",
+        "15",
         "30",
         "100"
       ],
@@ -220,8 +222,14 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "UclampFGMin",
-      "Duration": 58,
+      "Duration": 80,
       "Value": "15"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "UclampTAMin",
+      "Duration": 80,
+      "Value": "30"
     },
     {
       "PowerHint": "LAUNCH",
@@ -242,9 +250,10 @@
       "Value": "0"
     },
     {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Type": "EndHint",
-      "Value": "INTERACTION"
+      "PowerHint": "LAUNCH",
+      "Node": "UclampTAMin",
+      "Duration": 1500,
+      "Value": "30"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
